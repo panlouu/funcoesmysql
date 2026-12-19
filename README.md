@@ -1,6 +1,4 @@
-# MySQL essencial
-
-Referência rápida em português do que mais se usa no MySQL 8.0: comandos `CREATE` e as funções do dia a dia.
+# MySQL
 
 ## Índice
 
